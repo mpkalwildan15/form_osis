@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forum diskusi & aspirasi OSIS</title>
+    <link rel="icon" type="image/png" href="assets/mpklogo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <div class="container">
+        <header class="header">
+            <img src="assets/mpklogo.png" alt="Logo MPK" class="logo">
+            <h1 class="title">Forum diskusi & aspirasi OSIS</h1>
+            <p class="subtitle">Wadah kolaborasi pemikiran untuk transformasi organisasi yang lebih objektif dan
+                inklusif.</p>
+        </header>
+
+        <section class="important-notes">
+            <h2 class="notes-title">PANDUAN & TUJUAN EVALUASI</h2>
+            <ul class="notes-list">
+                <li><strong>Tujuan Form:</strong> Wadah ini dirancang untuk mengumpulkan evaluasi kerja dan dinamika
+                    internal OSIS (Osteria) demi perbaikan sistem organisasi ke depannya.</li>
+                <li><strong>Pencantuman Identitas:</strong> Mohon isi <strong>nama lengkap dan divisi Anda</strong> pada
+                    kolom identitas yang telah disediakan untuk validasi pertanggungjawaban aspirasi Anda.</li>
+                <li><strong>Sikap Profesional:</strong> Sampaikan kritik dan saran secara objektif, konstruktif, dan
+                    berbahasa santun. Fokuslah pada evaluasi kinerja yang membangun, bukan sentimen personal.</li>
+                <li><strong>Pentingnya Kejujuran:</strong> Isilah setiap bagian dengan sejujur-jujurnya. Suara dan
+                    masukan Anda adalah fondasi utama bagi transformasi OSIS yang lebih baik.</li>
+            </ul>
+        </section>
+
+        <form class="feedback-form" action="https://formspree.io/f/mrenavvl" method="POST">
+            <!-- Box 0: Identitas -->
+            <div class="form-group">
+                <div class="form-header">00 IDENTITAS DIRI</div>
+                <div class="input-row">
+                    <div class="input-col">
+                        <label class="form-label">Nama Lengkap</label>
+                        <input type="text" class="form-input" name="nama_lengkap"
+                            placeholder="Masukkan nama lengkap Anda..." required>
+                    </div>
+                    <div class="input-col">
+                        <label class="form-label">Divisi</label>
+                        <input type="text" class="form-input" name="divisi" placeholder="Masukkan asal divisi Anda..."
+                            required>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Box 1 -->
+            <div class="form-group">
+                <div class="form-header">01 KESAN & PESAN: OSTERIA</div>
+                <label class="form-label">Bagaimana kesan dan pesanmu selama menjabat di Osteria?</label>
+                <textarea class="form-textarea" name="kesan_pesan_osteria"
+                    placeholder="Ceritakan pengalamanmu di sini..." required></textarea>
+            </div>
+
+            <!-- Box 2 -->
+            <div class="form-group">
+                <div class="form-header">02 KRITIK & SARAN: KETUA DIVISI</div>
+                <label class="form-label">Berikan kritik dan saran yang membangun untuk Ketua Divisimu.</label>
+                <textarea class="form-textarea" name="kritik_saran_ketua_divisi"
+                    placeholder="Jujurlah, masukanmu sangat berarti untuk evaluasi..." required></textarea>
+            </div>
+
+            <!-- Box 3 -->
+            <div class="form-group">
+                <div class="form-header">03 KRITIK & SARAN: ANGGOTA INTI OSIS</div>
+                <label class="form-label">Berikan kritik dan saran untuk jajaran Anggota Inti OSIS.</label>
+                <textarea class="form-textarea" name="kritik_saran_anggota_inti_osis"
+                    placeholder="Tuliskan evaluasimu secara objektif..." required></textarea>
+            </div>
+
+            <!-- Box 4 -->
+            <div class="form-group">
+                <div class="form-header">04 KRITIK & SARAN: KETUA OSIS</div>
+                <label class="form-label">Berikan pesan atau kritik personal yang membangun langsung untuk Ketua
+                    OSIS.</label>
+                <textarea class="form-textarea" name="kritik_saran_ketua_osis"
+                    placeholder="Jujurlah, masukanmu adalah nutrisi untuk pertumbuhan kepemimpinannya..."
+                    required></textarea>
+            </div>
+
+            <!-- Box 5 -->
+            <div class="form-group">
+                <div class="form-header">05 MASUKAN: MPK</div>
+                <label class="form-label">Berikan masukan untuk MPK.</label>
+                <textarea class="form-textarea" name="kritik_saran_mpk"
+                    placeholder="Tuliskan harapanmu untuk kinerja MPK..." required></textarea>
+            </div>
+
+            <button type="submit" class="submit-btn">Kirim Aspirasi Anonim</button>
+        </form>
+
+        <div id="success-message" class="success-message" style="display: none;">
+            <div class="success-icon-wrapper">
+                <div class="success-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="4"
+                        stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5" />
+                    </svg>
+                </div>
+            </div>
+            <h2 class="success-title">Aspirasi Terkirim!</h2>
+            <p class="success-quote">"Terima kasih atas keberanianmu untuk bersuara. Kejujuranmu adalah bahan bakar
+                utama bagi perkembangan organisasi yang lebih harmonis."</p>
+            <button type="button" class="submit-btn" onclick="window.location.reload()">Kirim Tanggapan Lain</button>
+        </div>
+
+        <footer class="footer">
+            <p>© 2025/2026 Lisya.</p>
+            <p class="footer-highlight">ORIGINAL BY: OSTERIA PERIODE 2025/2026 STUDENT REPRESENTATIVE LEADER</p>
+        </footer>
+    </div>
+</body>
+
+</html>
